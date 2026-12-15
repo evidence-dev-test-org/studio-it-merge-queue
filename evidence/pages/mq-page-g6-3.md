@@ -1,5 +1,0 @@
----
-title: Integration test page
----
-
-Marker: mq-mxp0qi0y-g6-3
